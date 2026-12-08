@@ -10,4 +10,4 @@ resources:
   - ingressroute.yaml
 
 components:
-  - ../../../../components/cnpg-cluster/init
+  - ../../../../components/cnpg-cluster/normal

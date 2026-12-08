@@ -88,6 +88,12 @@ spec:
           USE_COMPAT_SSH_URI: false
         session:
           PROVIDER: redis
+        oauth2_client:
+          ENABLE_AUTO_REGISTRATION: true
+        service:
+          DISABLE_REGISTRATION: false
+          ALLOW_ONLY_EXTERNAL_REGISTRATION: true
+          SHOW_REGISTRATION_BUTTON: false
 
     resources:
       requests:
