@@ -22,7 +22,7 @@ spec:
     - name: kserve-container
       # Official llama.cpp ROCm server image, built with gfx1200 support.
       # Pin the image manifest; update deliberately after validating new builds.
-      image: ghcr.io/ggml-org/llama.cpp:server-rocm@sha256:f30115a8d7aec88e2909db15492b28a262f2263fa511b1bd14f98768856baa47
+      image: ghcr.io/ggml-org/llama.cpp:server-rocm@sha256:bf1dbb534d7590fc2ff75f8c76d55cbe9c4d455c6bc1dc303c65f7bfe7fd02a8
       imagePullPolicy: IfNotPresent
       command:
         - /app/llama-server
